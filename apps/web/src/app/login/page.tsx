@@ -83,19 +83,12 @@ export default function LoginPage() {
               />
             </div>
 
-            <div className="flex items-center justify-between text-sm">
-              <label className="flex items-center gap-2 text-slate-600">
-                <input type="checkbox" className="h-4 w-4 accent-blue-700" />
-                Remember me
-              </label>
-              <button
-                type="button"
-                onClick={() => alert("Password reset will be connected later.")}
-                className="font-semibold text-blue-700 hover:underline"
-              >
-                Forgot password?
-              </button>
-            </div>
+            <a
+  href="/forgot-password"
+  className="font-semibold text-blue-700 hover:underline"
+>
+  Forgot password?
+</a>
 
             <button
               type="submit"
@@ -105,9 +98,19 @@ export default function LoginPage() {
             </button>
           </form>
 
-          <p className="mt-8 text-center text-xs leading-6 text-slate-400">
+                    <p className="mt-8 text-center text-xs leading-6 text-slate-400">
             Secure student access · PADEEPZ 2.0
           </p>
+
+          <div className="mt-5 text-center text-sm text-slate-600">
+            Don't have an account?{" "}
+            <a
+              href="/register"
+              className="font-bold text-blue-700 hover:underline"
+            >
+              Register Now
+            </a>
+          </div>
         </section>
       </div>
     </main>

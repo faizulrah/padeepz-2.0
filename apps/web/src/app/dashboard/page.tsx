@@ -2,10 +2,10 @@
 const quickLinks = [
   { icon: "📚", title: "Study Materials", subtitle: "Notes and learning PDFs", color: "bg-blue-100", href: "/study-materials" },
   { icon: "📝", title: "Question Papers", subtitle: "Previous year papers", color: "bg-purple-100", href: "/question-papers" },
-  { icon: "📅", title: "Exam Timetable", subtitle: "Upcoming examinations", color: "bg-orange-100" },
-  { icon: "📊", title: "My Results", subtitle: "Academic performance", color: "bg-green-100" },
-  { icon: "🧮", title: "GPA Calculator", subtitle: "Calculate GPA and CGPA", color: "bg-pink-100" },
-  { icon: "🔔", title: "Notifications", subtitle: "Latest announcements", color: "bg-yellow-100" },
+  { icon: "📅", title: "Exam Timetable", subtitle: "Upcoming examinations", color: "bg-orange-100", href: "/exam-timetable" },
+  { icon: "📊", title: "My Results", subtitle: "Academic performance", color: "bg-green-100", href: "/results" },
+  { icon: "🧮", title: "GPA Calculator", subtitle: "Calculate GPA and CGPA", color: "bg-indigo-100", href: "/gpa-calculator" },
+  { icon: "🔔", title: "Notifications", subtitle: "Latest announcements", color: "bg-pink-100", href: "/notifications" },
 ];
 
 export default function DashboardPage() {
@@ -23,6 +23,9 @@ export default function DashboardPage() {
             <a href="#resources" className="block rounded-xl px-4 py-3 text-blue-100 hover:bg-blue-900">📅 Exam Timetable</a>
             <a href="#resources" className="block rounded-xl px-4 py-3 text-blue-100 hover:bg-blue-900">📊 Results</a>
             <a href="#resources" className="block rounded-xl px-4 py-3 text-blue-100 hover:bg-blue-900">🧮 GPA Calculator</a>
+            <a href="/profile" className="block rounded-xl px-4 py-3 text-blue-100 hover:bg-blue-900">
+  👤 My Profile
+</a>
           </nav>
 
           <a href="/" className="mt-16 block rounded-xl border border-blue-700 px-4 py-3 text-center text-sm text-blue-100 hover:bg-blue-900">
@@ -37,10 +40,25 @@ export default function DashboardPage() {
               <h1 className="mt-1 text-xl font-extrabold text-slate-900">Dashboard</h1>
             </div>
             <div className="flex items-center gap-3">
-              <span className="hidden text-sm text-slate-500 sm:block">Welcome, Student</span>
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 font-bold text-blue-800">S</div>
-              <a href="/login" className="rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50">Sign In</a>
-            </div>
+  <span className="hidden text-sm text-slate-500 sm:block">
+    Welcome, Student
+  </span>
+
+  <a
+    href="/profile"
+    title="My Profile"
+    className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 font-bold text-blue-800 hover:bg-blue-200"
+  >
+    S
+  </a>
+
+  <a
+    href="/login"
+    className="rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-700"
+  >
+    Logout
+  </a>
+</div>
           </header>
 
           <div className="p-5 sm:p-8">
